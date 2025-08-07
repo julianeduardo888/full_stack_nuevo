@@ -1,0 +1,74 @@
+.tamaño_imagen {
+    width: 300px;
+    height: auto;
+}
+
+.tamaño_video {
+    width: 400px;
+    height: auto;
+}
+
+.tamaño_video2 {
+    width: 600px;
+    height: auto;
+}
+
+
+
+.titulo1:hover{
+    color: blue;
+}
+
+.estilo_parrafos {
+    color: yellow;
+}
+
+input::placeholder{
+    color: red
+}
+
+p{
+    font-size: 16px;
+}
+
+.cajas_1{
+    background-color: red;
+    height: 300px;
+    width: 150px;
+}
+
+.cajas_2{
+    background-color: blue;
+    height: 300px;
+    width: 150px;
+}
+
+.cajas_3{
+    background-color: yellow;
+    height: 300px;
+    width: 150px;
+}
+
+.cajas_4{
+    background-color: green;
+    height: 300px;
+    width: 150px;
+}
+
+.display_inline{
+    display: inline;
+}
+
+.display_inline_block{
+    display: inline-block;
+    width: 100px;
+    width: 150px;
+}
+
+.flex_container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
